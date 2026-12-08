@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>for kaycee ♡</title>
+
+  <!-- Inline SVG Heart Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath fill='%23C93B6B' d='M32 56S10 41.5 10 23.5C10 15.8 16 10 23.2 10c4.2 0 7.1 2.1 8.8 4.8C33.7 12.1 36.6 10 40.8 10 48 10 54 15.8 54 23.5 54 41.5 32 56 32 56z'/%3E%3C/svg%3E">
+
+  <!-- Google Fonts: Playfair Display, Quicksand, Caveat -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600;1,700&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <!-- Shared Botanical SVG Symbol & Gradient Definitions (kept rendered with 0x0 size for cross-browser <use> support) -->
+  <svg class="svg-defs" aria-hidden="true" focusable="false">
+    <defs>
+      <!-- Stargazer Petal Gradient: yellow-green throat -> deep magenta -> blush pink -> crisp white tip -->
+      <radialGradient id="petalGrad" cx="50%" cy="88%" r="92%" fx="50%" fy="90%">
+        <stop offset="0%" stop-color="#D7E68A" />
+        <stop offset="16%" stop-color="#C93B6B" />
+        <stop offset="52%" stop-color="#E66793" />
+        <stop offset="80%" stop-color="#FADCE7" />
+        <stop offset="96%" stop-color="#FFF9FB" />
+        <stop offset="100%" stop-color="#FFFFFF" />
+      </radialGradient>
+
+      <!-- Deeper outer sepal gradient for layered contrast -->
+      <radialGradient id="sepalGrad" cx="50%" cy="90%" r="92%">
+        <stop offset="0%" stop-color="#B8D264" />
+        <stop offset="18%" stop-color="#B8305E" />
+        <stop offset="56%" stop-color="#DC5B88" />
+        <stop offset="84%" stop-color="#F6CFE0" />
+        <stop offset="100%" stop-color="#FFF7FA" />
+      </radialGradient>
+
+      <!-- Yellow-green nectar throat glow -->
+      <radialGradient id="throatGrad" cx="50%" cy="50%" r="50%">
+        <stop offset="0%" stop-color="#E5EE9E" />
+        <stop offset="55%" stop-color="#B8D264" stop-opacity="0.88" />
+        <stop offset="100%" stop-color="#C93B6B" stop-opacity="0" />
+      </radialGradient>
+
+      <!-- Warm orange-amber pollen anther gradient -->
+      <linearGradient id="antherGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#F0933E" />
+        <stop offset="100%" stop-color="#C9581A" />
+      </linearGradient>
+
+      <!-- Deep sage-green foliage gradient -->
+      <linearGradient id="leafGrad" x1="0%" y1="100%" x2="100%" y2="0%">
+        <stop offset="0%" stop-color="#2E5339" />
+        <stop offset="55%" stop-color="#4F7B58" />
+        <stop offset="100%" stop-color="#6B9871" />
+      </linearGradient>
+
+      <!-- Closed Pink Lily Bud Gradient -->
+      <linearGradient id="budGrad" x1="50%" y1="100%" x2="50%" y2="0%">
+        <stop offset="0%" stop-color="#6B9871" />
+        <stop offset="32%" stop-color="#E66793" />
+        <stop offset="72%" stop-color="#FADCE7" />
+        <stop offset="100%" stop-color="#FFF9FB" />
+      </linearGradient>
+
+      <!-- Soft botanical drop shadow -->
+      <filter id="bloomShadow" x="-22%" y="-22%" width="144%" height="144%">
+        <feDropShadow dx="0" dy="7" stdDeviation="8" flood-color="#7A2947" flood-opacity="0.16" />
+      </filter>
+
+      <!-- Single Outer Sepal -->
+      <g id="lily-sepal">
+        <path d="M 0,0 C -26,-26 -36,-88 -18,-132 C -8,-154 -2,-168 0,-174 C 2,-168 8,-154 18,-132 C 36,-88 26,-26 0,0 Z"
+              fill="url(#sepalGrad)" stroke="#FFFDFE" stroke-width="1.6" stroke-linejoin="round" />
+        <path d="M 0,-8 Q 0,-85 0,-162" stroke="#A62450" stroke-width="1.6" stroke-opacity="0.45" fill="none" />
+        <circle cx="-8" cy="-42" r="2.1" fill="#8E1B46" opacity="0.72" />
+        <circle cx="9" cy="-48" r="1.9" fill="#8E1B46" opacity="0.68" />
+        <circle cx="-5" cy="-64" r="1.7" fill="#8E1B46" opacity="0.6" />
+        <circle cx="7" cy="-70" r="1.8" fill="#8E1B46" opacity="0.65" />
+        <circle cx="0" cy="-84" r="1.5" fill="#8E1B46" opacity="0.52" />
+      </g>
+
+      <!-- Single Inner Ruffled Petal -->
+      <g id="lily-petal">
+        <path d="M 0,0 C -34,-24 -48,-76 -34,-120 C -28,-140 -14,-158 0,-172 C 14,-158 28,-140 34,-120 C 48,-76 34,-24 0,0 Z"
+              fill="url(#petalGrad)" stroke="#FFFFFF" stroke-width="2.2" stroke-linejoin="round" />
+        <path d="M -29,-114 C -22,-135 -12,-150 0,-166 C 12,-150 22,-135 29,-114"
+              fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-opacity="0.7" />
+        <path d="M 0,-6 L 0,-156" stroke="#A62450" stroke-width="2" stroke-opacity="0.4" fill="none" />
+        <circle cx="-11" cy="-38" r="2.4" fill="#8E1B46" opacity="0.82" />
+        <circle cx="12" cy="-42" r="2.2" fill="#8E1B46" opacity="0.78" />
+        <circle cx="-16" cy="-58" r="2.0" fill="#8E1B46" opacity="0.76" />
+        <circle cx="15" cy="-62" r="2.1" fill="#8E1B46" opacity="0.75" />
+        <circle cx="-7" cy="-76" r="1.8" fill="#8E1B46" opacity="0.68" />
+        <circle cx="9" cy="-80" r="1.9" fill="#8E1B46" opacity="0.7" />
+        <circle cx="-12" cy="-94" r="1.5" fill="#8E1B46" opacity="0.58" />
+        <circle cx="10" cy="-98" r="1.5" fill="#8E1B46" opacity="0.55" />
+        <circle cx="0" cy="-54" r="2.0" fill="#8E1B46" opacity="0.72" />
+      </g>
+
+      <!-- Single Stamen (curved filament + warm orange anther) -->
+      <g id="lily-stamen">
+        <path d="M 0,0 Q 7,-34 14,-66" fill="none" stroke="#C5D977" stroke-width="2.2" stroke-linecap="round" />
+        <ellipse cx="15" cy="-69" rx="6.8" ry="3.2" transform="rotate(-18 15 -69)" fill="url(#antherGrad)" />
+        <ellipse cx="14.5" cy="-70" rx="4.2" ry="1.3" transform="rotate(-18 14.5 -70)" fill="#F9C174" opacity="0.65" />
+      </g>
+
+      <!-- Complete 6-Petal Stargazer Lily Bloom -->
+      <g id="stargazer-bloom" filter="url(#bloomShadow)">
+        <g class="bloom-sepals">
+          <use href="#lily-sepal" transform="rotate(0)" />
+          <use href="#lily-sepal" transform="rotate(120)" />
+          <use href="#lily-sepal" transform="rotate(240)" />
+        </g>
+        <g class="bloom-petals">
+          <use href="#lily-petal" transform="rotate(60)" />
+          <use href="#lily-petal" transform="rotate(180)" />
+          <use href="#lily-petal" transform="rotate(300)" />
+        </g>
+        <circle cx="0" cy="0" r="30" fill="url(#throatGrad)" />
+        <g class="bloom-stamens">
+          <use href="#lily-stamen" transform="rotate(15)" />
+          <use href="#lily-stamen" transform="rotate(75)" />
+          <use href="#lily-stamen" transform="rotate(135)" />
+          <use href="#lily-stamen" transform="rotate(195)" />
+          <use href="#lily-stamen" transform="rotate(255)" />
+          <use href="#lily-stamen" transform="rotate(315)" />
+        </g>
+        <path d="M 0,0 Q -3,-24 2,-48" fill="none" stroke="#9FC257" stroke-width="2.8" stroke-linecap="round" />
+        <circle cx="2" cy="-50" r="4.5" fill="#B6D164" stroke="#85A744" stroke-width="1" />
+      </g>
+
+      <!-- Slender Pointed Lily Leaf -->
+      <g id="lily-leaf">
+        <path d="M 0,0 C -18,-48 -20,-118 0,-182 C 20,-118 18,-48 0,0 Z" fill="url(#leafGrad)" />
+        <path d="M 0,-6 L 0,-172" stroke="#86B28B" stroke-width="1.4" stroke-opacity="0.55" fill="none" />
+      </g>
+
+      <!-- Closed Pink Lily Bud -->
+      <g id="lily-bud">
+        <path d="M 0,0 C -14,-24 -16,-62 0,-92 C 16,-62 14,-24 0,0 Z" fill="url(#budGrad)" stroke="#FFF8FA" stroke-width="1.2" />
+        <path d="M 0,-4 C -5,-32 -4,-62 0,-88" stroke="#C93B6B" stroke-width="1.2" stroke-opacity="0.45" fill="none" />
+      </g>
+    </defs>
+  </svg>
+
+  <!-- Persistent Warm Crumpled Paper Background -->
+  <div class="paper-bg" aria-hidden="true"></div>
+
+  <!-- Ambient Floating Petals Layer (Active in Scenes 2 & 3) -->
+  <div id="petal-layer" class="petal-layer" aria-hidden="true"></div>
+
+  <!-- Persistent Botanical Stargazer Lily Stage (Shared across Scenes 2 & 3) -->
+  <div id="lily-stage" class="lily-stage" aria-hidden="true">
+    <!-- 4 Foliage & Bud Clusters -->
+    <div class="lily-node lily-foliage foliage-1">
+      <svg viewBox="-190 -200 320 260">
+        <use href="#lily-leaf" transform="rotate(-48) scale(0.95)" />
+        <use href="#lily-leaf" transform="translate(-14, 18) rotate(-76) scale(0.8)" />
+        <use href="#lily-bud" transform="translate(-18, -12) rotate(-32) scale(0.88)" />
+      </svg>
+    </div>
+
+    <div class="lily-node lily-foliage foliage-2">
+      <svg viewBox="-130 -200 320 260">
+        <use href="#lily-leaf" transform="rotate(46) scale(0.95)" />
+        <use href="#lily-leaf" transform="translate(14, 18) rotate(74) scale(0.78)" />
+        <use href="#lily-bud" transform="translate(20, -12) rotate(28) scale(0.86)" />
+      </svg>
+    </div>
+
+    <div class="lily-node lily-foliage foliage-3">
+      <svg viewBox="-190 -60 320 260">
+        <use href="#lily-leaf" transform="rotate(-128) scale(0.92)" />
+        <use href="#lily-leaf" transform="translate(14, 12) rotate(-154) scale(0.78)" />
+      </svg>
+    </div>
+
+    <div class="lily-node lily-foliage foliage-4">
+      <svg viewBox="-130 -60 320 260">
+        <use href="#lily-leaf" transform="rotate(126) scale(0.92)" />
+        <use href="#lily-leaf" transform="translate(-14, 12) rotate(152) scale(0.78)" />
+        <use href="#lily-bud" transform="translate(18, 12) rotate(138) scale(0.82)" />
+      </svg>
+    </div>
+
+    <!-- 6 Layered Stargazer Lily Blooms -->
+    <div class="lily-node lily-bloom lily-2">
+      <svg viewBox="-210 -210 420 420" class="lily-sway">
+        <use href="#stargazer-bloom" transform="rotate(-24)" />
+      </svg>
+    </div>
+
+    <div class="lily-node lily-bloom lily-3">
+      <svg viewBox="-210 -210 420 420" class="lily-sway">
+        <use href="#stargazer-bloom" transform="rotate(22)" />
+      </svg>
+    </div>
+
+    <div class="lily-node lily-bloom lily-4">
+      <svg viewBox="-210 -210 420 420" class="lily-sway">
+        <use href="#stargazer-bloom" transform="rotate(-14)" />
+      </svg>
+    </div>
+
+    <div class="lily-node lily-bloom lily-5">
+      <svg viewBox="-210 -210 420 420" class="lily-sway">
+        <use href="#stargazer-bloom" transform="rotate(18)" />
+      </svg>
+    </div>
+
+    <div class="lily-node lily-bloom lily-6">
+      <svg viewBox="-210 -210 420 420" class="lily-sway">
+        <use href="#stargazer-bloom" transform="rotate(-40)" />
+      </svg>
+    </div>
+
+    <!-- Hero Center Bloom (on top) -->
+    <div class="lily-node lily-bloom lily-1">
+      <svg viewBox="-210 -210 420 420" class="lily-sway">
+        <use href="#stargazer-bloom" transform="rotate(6)" />
+      </svg>
+    </div>
+  </div>
+
+  <main id="app" class="app">
+    <!-- ==================== SCENE 1: CURIOUS GREETING ==================== -->
+    <section id="scene-greeting" class="scene scene-greeting is-active" aria-label="Greeting">
+      <div class="greeting-stack">
+        <div class="chiikawa-stage">
+          <!-- Floating pastel sparkles -->
+          <svg class="sparkle sparkle-1" viewBox="0 0 24 24" aria-hidden="true">
+            <path fill="#E86B94" d="M12 1l2.6 7.4L22 11l-7.4 2.6L12 21l-2.6-7.4L2 11l7.4-2.6z" />
+          </svg>
+          <svg class="sparkle sparkle-2" viewBox="0 0 24 24" aria-hidden="true">
+            <path fill="#F2B880" d="M12 1l2.6 7.4L22 11l-7.4 2.6L12 21l-2.6-7.4L2 11l7.4-2.6z" />
+          </svg>
+          <svg class="sparkle sparkle-3" viewBox="0 0 24 24" aria-hidden="true">
+            <path fill="#C93B6B" d="M12 1l2.6 7.4L22 11l-7.4 2.6L12 21l-2.6-7.4L2 11l7.4-2.6z" />
+          </svg>
+          <svg class="sparkle sparkle-4" viewBox="0 0 24 24" aria-hidden="true">
+            <path fill="#F4A7BF" d="M12 1l2.6 7.4L22 11l-7.4 2.6L12 21l-2.6-7.4L2 11l7.4-2.6z" />
+          </svg>
+
+          <!-- Curious floating question mark -->
+          <span class="curious-q" aria-hidden="true">?</span>
+
+          <div class="chiikawa-bob">
+            <img
+              src="./assets/chiikawa.png"
+              alt="Cute blushing Chiikawa"
+              class="chiikawa-img"
+              width="120"
+              height="137"
+              decoding="async"
+            >
+          </div>
+        </div>
+
+        <h1 class="greeting-title">HEY, KAYCEE!</h1>
+        <p class="greeting-sub">wanna see something?</p>
+
+        <div class="choice-row">
+          <button type="button" id="btn-no" class="choice-btn choice-no" aria-label="No">
+            <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
+              <path fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" d="M6.5 6.5l11 11M17.5 6.5l-11 11" />
+            </svg>
+          </button>
+
+          <button type="button" id="btn-yes" class="choice-btn choice-yes" aria-label="Yes">
+            <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true">
+              <path fill="none" stroke="currentColor" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round" d="M5.5 12.5l4.5 4.5 8.5-9.5" />
+            </svg>
+          </button>
+        </div>
+
+        <p id="cheeky-msg" class="cheeky-msg" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <!-- ==================== SCENE 2: BLOOMING PINK LILIES ==================== -->
+    <section id="scene-lilies" class="scene scene-lilies" aria-label="Blooming lilies" aria-hidden="true">
+      <div class="lilies-overlay">
+        <button type="button" id="btn-more" class="more-pill-btn">
+          <svg class="btn-heart-icon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true">
+            <path fill="currentColor" d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" />
+          </svg>
+          <span>there's more here</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- ==================== SCENE 3: "CRUSH KO" PHOTO REVEAL ==================== -->
+    <section id="scene-gallery" class="scene scene-gallery" aria-label="Photo memories" aria-hidden="true">
+      <div class="gallery-wrap">
+        <header class="gallery-header">
+          <span class="header-flourish" aria-hidden="true">✿</span>
+          <h2 class="crush-caption">
+            crush ko <span class="pulse-heart" aria-hidden="true">♥</span>
+          </h2>
+          <span class="header-flourish" aria-hidden="true">✿</span>
+        </header>
+
+        <div class="polaroid-grid">
+          <button
+            type="button"
+            class="polaroid-card"
+            data-index="0"
+            data-caption="pretty ✿"
+            style="--tilt: -3.2deg;"
+          >
+            <span class="washi-tape" aria-hidden="true"></span>
+            <span class="polaroid-frame">
+              <img
+                src="./assets/kaycee1.jpg"
+                alt="Kaycee holding a small red flower bouquet"
+                class="polaroid-img pos-1"
+                loading="eager"
+                decoding="async"
+              >
+            </span>
+            <span class="polaroid-caption">pretty ✿</span>
+          </button>
+
+          <button
+            type="button"
+            class="polaroid-card"
+            data-index="1"
+            data-caption="star girl ★"
+            style="--tilt: 2.6deg;"
+          >
+            <span class="washi-tape" aria-hidden="true"></span>
+            <span class="polaroid-frame">
+              <img
+                src="./assets/kaycee2.jpg"
+                alt="Close-up portrait of Kaycee smiling with a star sticker"
+                class="polaroid-img pos-2"
+                loading="eager"
+                decoding="async"
+              >
+            </span>
+            <span class="polaroid-caption">star girl ★</span>
+          </button>
+
+          <button
+            type="button"
+            class="polaroid-card"
+            data-index="2"
+            data-caption="cutie ♡"
+            style="--tilt: -2.2deg;"
+          >
+            <span class="washi-tape" aria-hidden="true"></span>
+            <span class="polaroid-frame">
+              <img
+                src="./assets/kaycee3.jpg"
+                alt="Kaycee peeking over a burger at a cafe"
+                class="polaroid-img pos-3"
+                loading="eager"
+                decoding="async"
+              >
+            </span>
+            <span class="polaroid-caption">cutie ♡</span>
+          </button>
+
+          <button
+            type="button"
+            class="polaroid-card"
+            data-index="3"
+            data-caption="us hehe ♥"
+            style="--tilt: 3.3deg;"
+          >
+            <span class="washi-tape" aria-hidden="true"></span>
+            <span class="polaroid-frame">
+              <img
+                src="./assets/kaycee4.jpg"
+                alt="Selfie of the two of us together"
+                class="polaroid-img pos-4"
+                loading="eager"
+                decoding="async"
+              >
+            </span>
+            <span class="polaroid-caption">us hehe ♥</span>
+          </button>
+        </div>
+
+        <button type="button" id="btn-replay" class="replay-btn">
+          <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true">
+            <path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M3 12a9 9 0 1 0 3-6.7L3 8m0-5v5h5" />
+          </svg>
+          <span>replay</span>
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== POLAROID LIGHTBOX ==================== -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-caption" hidden>
+    <div class="lightbox-backdrop"></div>
+
+    <div class="lightbox-content">
+      <button type="button" id="lightbox-close" class="lightbox-close" aria-label="Close photo">
+        <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+          <path fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" d="M6 6l12 12M18 6l-12 12" />
+        </svg>
+      </button>
+
+      <button type="button" id="lightbox-prev" class="lightbox-nav lightbox-prev" aria-label="Previous photo">
+        <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
+          <path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M15 6l-6 6 6 6" />
+        </svg>
+      </button>
+
+      <figure class="lightbox-polaroid">
+        <div class="lightbox-img-wrap">
+          <img id="lightbox-img" src="" alt="">
+        </div>
+        <figcaption class="lightbox-meta">
+          <span id="lightbox-caption" class="lightbox-caption"></span>
+          <span id="lightbox-counter" class="lightbox-counter">1 / 4</span>
+        </figcaption>
+      </figure>
+
+      <button type="button" id="lightbox-next" class="lightbox-nav lightbox-next" aria-label="Next photo">
+        <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
+          <path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M9 6l6 6-6 6" />
+        </svg>
+      </button>
+    </div>
+  </div>
+
+  <script src="./script.js" defer></script>
+</body>
+</html>
