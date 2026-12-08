@@ -108,31 +108,6 @@
         <ellipse cx="14.5" cy="-70" rx="4.2" ry="1.3" transform="rotate(-18 14.5 -70)" fill="#F9C174" opacity="0.65" />
       </g>
 
-      <!-- Complete 6-Petal Stargazer Lily Bloom -->
-      <g id="stargazer-bloom" filter="url(#bloomShadow)">
-        <g class="bloom-sepals">
-          <use href="#lily-sepal" transform="rotate(0)" />
-          <use href="#lily-sepal" transform="rotate(120)" />
-          <use href="#lily-sepal" transform="rotate(240)" />
-        </g>
-        <g class="bloom-petals">
-          <use href="#lily-petal" transform="rotate(60)" />
-          <use href="#lily-petal" transform="rotate(180)" />
-          <use href="#lily-petal" transform="rotate(300)" />
-        </g>
-        <circle cx="0" cy="0" r="30" fill="url(#throatGrad)" />
-        <g class="bloom-stamens">
-          <use href="#lily-stamen" transform="rotate(15)" />
-          <use href="#lily-stamen" transform="rotate(75)" />
-          <use href="#lily-stamen" transform="rotate(135)" />
-          <use href="#lily-stamen" transform="rotate(195)" />
-          <use href="#lily-stamen" transform="rotate(255)" />
-          <use href="#lily-stamen" transform="rotate(315)" />
-        </g>
-        <path d="M 0,0 Q -3,-24 2,-48" fill="none" stroke="#9FC257" stroke-width="2.8" stroke-linecap="round" />
-        <circle cx="2" cy="-50" r="4.5" fill="#B6D164" stroke="#85A744" stroke-width="1" />
-      </g>
-
       <!-- Slender Pointed Lily Leaf -->
       <g id="lily-leaf">
         <path d="M 0,0 C -18,-48 -20,-118 0,-182 C 20,-118 18,-48 0,0 Z" fill="url(#leafGrad)" />
@@ -155,6 +130,9 @@
 
   <!-- Persistent Botanical Stargazer Lily Stage (Shared across Scenes 2 & 3) -->
   <div id="lily-stage" class="lily-stage" aria-hidden="true">
+    <!-- Luminous Rose-Magenta Bloom Aura -->
+    <div class="lily-aura"></div>
+
     <!-- 4 Foliage & Bud Clusters -->
     <div class="lily-node lily-foliage foliage-1">
       <svg viewBox="-190 -200 320 260">
@@ -187,41 +165,201 @@
       </svg>
     </div>
 
-    <!-- 6 Layered Stargazer Lily Blooms -->
-    <div class="lily-node lily-bloom lily-2">
+    <!-- 7 Layered Stargazer Lily Blooms with Multi-Stage Petal Unfurling -->
+    <div class="lily-node lily-bloom lily-2" style="--bloom-delay: 0.22s;">
       <svg viewBox="-210 -210 420 420" class="lily-sway">
-        <use href="#stargazer-bloom" transform="rotate(-24)" />
+        <g class="bloom-core" filter="url(#bloomShadow)" transform="rotate(-24)">
+          <g class="bloom-sepals">
+            <use href="#lily-sepal" transform="rotate(0)" />
+            <use href="#lily-sepal" transform="rotate(120)" />
+            <use href="#lily-sepal" transform="rotate(240)" />
+          </g>
+          <g class="bloom-petals">
+            <use href="#lily-petal" transform="rotate(60)" />
+            <use href="#lily-petal" transform="rotate(180)" />
+            <use href="#lily-petal" transform="rotate(300)" />
+          </g>
+          <circle class="bloom-throat" cx="0" cy="0" r="32" fill="url(#throatGrad)" />
+          <g class="bloom-stamens">
+            <use href="#lily-stamen" transform="rotate(15)" />
+            <use href="#lily-stamen" transform="rotate(75)" />
+            <use href="#lily-stamen" transform="rotate(135)" />
+            <use href="#lily-stamen" transform="rotate(195)" />
+            <use href="#lily-stamen" transform="rotate(255)" />
+            <use href="#lily-stamen" transform="rotate(315)" />
+            <path d="M 0,0 Q -3,-24 2,-48" fill="none" stroke="#9FC257" stroke-width="2.8" stroke-linecap="round" />
+            <circle cx="2" cy="-50" r="4.5" fill="#B6D164" stroke="#85A744" stroke-width="1" />
+          </g>
+        </g>
       </svg>
     </div>
 
-    <div class="lily-node lily-bloom lily-3">
+    <div class="lily-node lily-bloom lily-3" style="--bloom-delay: 0.32s;">
       <svg viewBox="-210 -210 420 420" class="lily-sway">
-        <use href="#stargazer-bloom" transform="rotate(22)" />
+        <g class="bloom-core" filter="url(#bloomShadow)" transform="rotate(22)">
+          <g class="bloom-sepals">
+            <use href="#lily-sepal" transform="rotate(0)" />
+            <use href="#lily-sepal" transform="rotate(120)" />
+            <use href="#lily-sepal" transform="rotate(240)" />
+          </g>
+          <g class="bloom-petals">
+            <use href="#lily-petal" transform="rotate(60)" />
+            <use href="#lily-petal" transform="rotate(180)" />
+            <use href="#lily-petal" transform="rotate(300)" />
+          </g>
+          <circle class="bloom-throat" cx="0" cy="0" r="32" fill="url(#throatGrad)" />
+          <g class="bloom-stamens">
+            <use href="#lily-stamen" transform="rotate(15)" />
+            <use href="#lily-stamen" transform="rotate(75)" />
+            <use href="#lily-stamen" transform="rotate(135)" />
+            <use href="#lily-stamen" transform="rotate(195)" />
+            <use href="#lily-stamen" transform="rotate(255)" />
+            <use href="#lily-stamen" transform="rotate(315)" />
+            <path d="M 0,0 Q -3,-24 2,-48" fill="none" stroke="#9FC257" stroke-width="2.8" stroke-linecap="round" />
+            <circle cx="2" cy="-50" r="4.5" fill="#B6D164" stroke="#85A744" stroke-width="1" />
+          </g>
+        </g>
       </svg>
     </div>
 
-    <div class="lily-node lily-bloom lily-4">
+    <div class="lily-node lily-bloom lily-4" style="--bloom-delay: 0.44s;">
       <svg viewBox="-210 -210 420 420" class="lily-sway">
-        <use href="#stargazer-bloom" transform="rotate(-14)" />
+        <g class="bloom-core" filter="url(#bloomShadow)" transform="rotate(-14)">
+          <g class="bloom-sepals">
+            <use href="#lily-sepal" transform="rotate(0)" />
+            <use href="#lily-sepal" transform="rotate(120)" />
+            <use href="#lily-sepal" transform="rotate(240)" />
+          </g>
+          <g class="bloom-petals">
+            <use href="#lily-petal" transform="rotate(60)" />
+            <use href="#lily-petal" transform="rotate(180)" />
+            <use href="#lily-petal" transform="rotate(300)" />
+          </g>
+          <circle class="bloom-throat" cx="0" cy="0" r="32" fill="url(#throatGrad)" />
+          <g class="bloom-stamens">
+            <use href="#lily-stamen" transform="rotate(15)" />
+            <use href="#lily-stamen" transform="rotate(75)" />
+            <use href="#lily-stamen" transform="rotate(135)" />
+            <use href="#lily-stamen" transform="rotate(195)" />
+            <use href="#lily-stamen" transform="rotate(255)" />
+            <use href="#lily-stamen" transform="rotate(315)" />
+            <path d="M 0,0 Q -3,-24 2,-48" fill="none" stroke="#9FC257" stroke-width="2.8" stroke-linecap="round" />
+            <circle cx="2" cy="-50" r="4.5" fill="#B6D164" stroke="#85A744" stroke-width="1" />
+          </g>
+        </g>
       </svg>
     </div>
 
-    <div class="lily-node lily-bloom lily-5">
+    <div class="lily-node lily-bloom lily-5" style="--bloom-delay: 0.54s;">
       <svg viewBox="-210 -210 420 420" class="lily-sway">
-        <use href="#stargazer-bloom" transform="rotate(18)" />
+        <g class="bloom-core" filter="url(#bloomShadow)" transform="rotate(18)">
+          <g class="bloom-sepals">
+            <use href="#lily-sepal" transform="rotate(0)" />
+            <use href="#lily-sepal" transform="rotate(120)" />
+            <use href="#lily-sepal" transform="rotate(240)" />
+          </g>
+          <g class="bloom-petals">
+            <use href="#lily-petal" transform="rotate(60)" />
+            <use href="#lily-petal" transform="rotate(180)" />
+            <use href="#lily-petal" transform="rotate(300)" />
+          </g>
+          <circle class="bloom-throat" cx="0" cy="0" r="32" fill="url(#throatGrad)" />
+          <g class="bloom-stamens">
+            <use href="#lily-stamen" transform="rotate(15)" />
+            <use href="#lily-stamen" transform="rotate(75)" />
+            <use href="#lily-stamen" transform="rotate(135)" />
+            <use href="#lily-stamen" transform="rotate(195)" />
+            <use href="#lily-stamen" transform="rotate(255)" />
+            <use href="#lily-stamen" transform="rotate(315)" />
+            <path d="M 0,0 Q -3,-24 2,-48" fill="none" stroke="#9FC257" stroke-width="2.8" stroke-linecap="round" />
+            <circle cx="2" cy="-50" r="4.5" fill="#B6D164" stroke="#85A744" stroke-width="1" />
+          </g>
+        </g>
       </svg>
     </div>
 
-    <div class="lily-node lily-bloom lily-6">
+    <div class="lily-node lily-bloom lily-6" style="--bloom-delay: 0.66s;">
       <svg viewBox="-210 -210 420 420" class="lily-sway">
-        <use href="#stargazer-bloom" transform="rotate(-40)" />
+        <g class="bloom-core" filter="url(#bloomShadow)" transform="rotate(-40)">
+          <g class="bloom-sepals">
+            <use href="#lily-sepal" transform="rotate(0)" />
+            <use href="#lily-sepal" transform="rotate(120)" />
+            <use href="#lily-sepal" transform="rotate(240)" />
+          </g>
+          <g class="bloom-petals">
+            <use href="#lily-petal" transform="rotate(60)" />
+            <use href="#lily-petal" transform="rotate(180)" />
+            <use href="#lily-petal" transform="rotate(300)" />
+          </g>
+          <circle class="bloom-throat" cx="0" cy="0" r="32" fill="url(#throatGrad)" />
+          <g class="bloom-stamens">
+            <use href="#lily-stamen" transform="rotate(15)" />
+            <use href="#lily-stamen" transform="rotate(75)" />
+            <use href="#lily-stamen" transform="rotate(135)" />
+            <use href="#lily-stamen" transform="rotate(195)" />
+            <use href="#lily-stamen" transform="rotate(255)" />
+            <use href="#lily-stamen" transform="rotate(315)" />
+            <path d="M 0,0 Q -3,-24 2,-48" fill="none" stroke="#9FC257" stroke-width="2.8" stroke-linecap="round" />
+            <circle cx="2" cy="-50" r="4.5" fill="#B6D164" stroke="#85A744" stroke-width="1" />
+          </g>
+        </g>
+      </svg>
+    </div>
+
+    <div class="lily-node lily-bloom lily-7" style="--bloom-delay: 0.76s;">
+      <svg viewBox="-210 -210 420 420" class="lily-sway">
+        <g class="bloom-core" filter="url(#bloomShadow)" transform="rotate(32)">
+          <g class="bloom-sepals">
+            <use href="#lily-sepal" transform="rotate(0)" />
+            <use href="#lily-sepal" transform="rotate(120)" />
+            <use href="#lily-sepal" transform="rotate(240)" />
+          </g>
+          <g class="bloom-petals">
+            <use href="#lily-petal" transform="rotate(60)" />
+            <use href="#lily-petal" transform="rotate(180)" />
+            <use href="#lily-petal" transform="rotate(300)" />
+          </g>
+          <circle class="bloom-throat" cx="0" cy="0" r="32" fill="url(#throatGrad)" />
+          <g class="bloom-stamens">
+            <use href="#lily-stamen" transform="rotate(15)" />
+            <use href="#lily-stamen" transform="rotate(75)" />
+            <use href="#lily-stamen" transform="rotate(135)" />
+            <use href="#lily-stamen" transform="rotate(195)" />
+            <use href="#lily-stamen" transform="rotate(255)" />
+            <use href="#lily-stamen" transform="rotate(315)" />
+            <path d="M 0,0 Q -3,-24 2,-48" fill="none" stroke="#9FC257" stroke-width="2.8" stroke-linecap="round" />
+            <circle cx="2" cy="-50" r="4.5" fill="#B6D164" stroke="#85A744" stroke-width="1" />
+          </g>
+        </g>
       </svg>
     </div>
 
     <!-- Hero Center Bloom (on top) -->
-    <div class="lily-node lily-bloom lily-1">
+    <div class="lily-node lily-bloom lily-1" style="--bloom-delay: 0.05s;">
       <svg viewBox="-210 -210 420 420" class="lily-sway">
-        <use href="#stargazer-bloom" transform="rotate(6)" />
+        <g class="bloom-core" filter="url(#bloomShadow)" transform="rotate(6)">
+          <g class="bloom-sepals">
+            <use href="#lily-sepal" transform="rotate(0)" />
+            <use href="#lily-sepal" transform="rotate(120)" />
+            <use href="#lily-sepal" transform="rotate(240)" />
+          </g>
+          <g class="bloom-petals">
+            <use href="#lily-petal" transform="rotate(60)" />
+            <use href="#lily-petal" transform="rotate(180)" />
+            <use href="#lily-petal" transform="rotate(300)" />
+          </g>
+          <circle class="bloom-throat" cx="0" cy="0" r="32" fill="url(#throatGrad)" />
+          <g class="bloom-stamens">
+            <use href="#lily-stamen" transform="rotate(15)" />
+            <use href="#lily-stamen" transform="rotate(75)" />
+            <use href="#lily-stamen" transform="rotate(135)" />
+            <use href="#lily-stamen" transform="rotate(195)" />
+            <use href="#lily-stamen" transform="rotate(255)" />
+            <use href="#lily-stamen" transform="rotate(315)" />
+            <path d="M 0,0 Q -3,-24 2,-48" fill="none" stroke="#9FC257" stroke-width="2.8" stroke-linecap="round" />
+            <circle cx="2" cy="-50" r="4.5" fill="#B6D164" stroke="#85A744" stroke-width="1" />
+          </g>
+        </g>
       </svg>
     </div>
   </div>
@@ -384,6 +522,46 @@
             </span>
             <span class="polaroid-caption">us hehe ♥</span>
           </button>
+
+          <button
+            type="button"
+            class="polaroid-card"
+            data-index="4"
+            data-caption="so pretty ✦"
+            style="--tilt: -2.8deg;"
+          >
+            <span class="washi-tape" aria-hidden="true"></span>
+            <span class="polaroid-frame">
+              <img
+                src="./assets/kaycee5.jpg"
+                alt="Kaycee looking over her glasses"
+                class="polaroid-img pos-5"
+                loading="eager"
+                decoding="async"
+              >
+            </span>
+            <span class="polaroid-caption">so pretty ✦</span>
+          </button>
+
+          <button
+            type="button"
+            class="polaroid-card"
+            data-index="5"
+            data-caption="my favorite ♡"
+            style="--tilt: 2.5deg;"
+          >
+            <span class="washi-tape" aria-hidden="true"></span>
+            <span class="polaroid-frame">
+              <img
+                src="./assets/kaycee6.jpg"
+                alt="Kaycee smiling by the holiday lights with a drink"
+                class="polaroid-img pos-6"
+                loading="eager"
+                decoding="async"
+              >
+            </span>
+            <span class="polaroid-caption">my favorite ♡</span>
+          </button>
         </div>
 
         <button type="button" id="btn-replay" class="replay-btn">
@@ -419,7 +597,7 @@
         </div>
         <figcaption class="lightbox-meta">
           <span id="lightbox-caption" class="lightbox-caption"></span>
-          <span id="lightbox-counter" class="lightbox-counter">1 / 4</span>
+          <span id="lightbox-counter" class="lightbox-counter">1 / 6</span>
         </figcaption>
       </figure>
 

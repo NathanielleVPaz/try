@@ -243,6 +243,38 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
+  function spawnBloomMotes() {
+    if (prefersReducedMotion()) return;
+    const count = 16;
+    const colors = [
+      'radial-gradient(circle, #FFFDF9 0%, #FADCE7 55%, rgba(230, 103, 147, 0) 100%)',
+      'radial-gradient(circle, #FFF8E6 0%, #F7C97E 55%, rgba(240, 147, 62, 0) 100%)',
+      'radial-gradient(circle, #FFFFFF 0%, #F4A7BF 60%, rgba(201, 59, 107, 0) 100%)'
+    ];
+
+    for (let i = 0; i < count; i += 1) {
+      const mote = document.createElement('span');
+      mote.className = 'bloom-mote';
+
+      const size = 6 + Math.random() * 8;
+      const angle = (Math.PI * 2 * i) / count + (Math.random() - 0.5) * 0.35;
+      const radius = 110 + Math.random() * 150;
+      const dur = 1.25 + Math.random() * 0.6;
+      const delay = Math.random() * 0.5;
+
+      mote.style.width = `${size.toFixed(1)}px`;
+      mote.style.height = `${size.toFixed(1)}px`;
+      mote.style.background = colors[i % colors.length];
+      mote.style.setProperty('--mx', `${(Math.cos(angle) * radius).toFixed(1)}px`);
+      mote.style.setProperty('--my', `${(Math.sin(angle) * radius).toFixed(1)}px`);
+      mote.style.setProperty('--mote-dur', `${dur.toFixed(2)}s`);
+      mote.style.setProperty('--mote-delay', `${delay.toFixed(2)}s`);
+
+      document.body.appendChild(mote);
+      window.setTimeout(() => mote.remove(), 1900);
+    }
+  }
+
   function goToSceneLilies() {
     if (currentScene !== 'greeting') return;
     currentScene = 'lilies';
@@ -251,20 +283,21 @@ document.addEventListener('DOMContentLoaded', () => {
     body.classList.add('theme-lilies');
     setActiveScene(sceneLilies);
 
-    // Trigger blooming animation from center
+    // Trigger dramatic multi-stage blooming animation from center
     lilyStage.classList.remove('is-framed');
     void lilyStage.offsetWidth;
     lilyStage.classList.add('is-blooming');
 
+    spawnBloomMotes();
     startPetals();
 
-    // Reveal the "there's more here" pill once the blooms finish unfurling (~2.1s)
+    // Reveal the "there's more here" pill once all petals & stamens finish unfurling (~2.35s)
     window.clearTimeout(bloomTimer);
     bloomTimer = window.setTimeout(() => {
       if (currentScene === 'lilies') {
         btnMore.classList.add('is-visible');
       }
-    }, 2100);
+    }, 2350);
   }
 
   function goToSceneGallery() {
